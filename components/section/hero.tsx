@@ -104,7 +104,7 @@ export default function Hero() {
         </Motion>
       </div>
 
-      {/*  */}
+      {/* CONTENT & CTA */}
       <Motion
         initial='hidden'
         whileInView='visible'

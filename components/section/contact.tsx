@@ -1,5 +1,5 @@
+import Section from '@/components/client/section'
+
 export default function Contact() {
-  return (
-    <div>Contact</div>
-  )
+  return <Section id='contact' tone='dark' className='h-screen'></Section>
 }
