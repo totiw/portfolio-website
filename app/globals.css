@@ -14,6 +14,7 @@
   --color-ink-invert: var(--ink-invert);
   --color-ink-invert-muted: var(--ink-invert-muted);
   --color-brand: var(--brand);
+  --color-watermark: var(--watermark);
   --color-cardbg: var(--cardbg);
   --color-carddark: var(--carddark);
   --font-mono: var(--font-geist-mono);
@@ -62,6 +63,7 @@
   --page: #f2f2ee;
   --surface: #ffffff;
   --brand: #3b82f6;
+  --watermark: #dcded4;
   --ink: #101210;
   --ink-muted: #51564f;
   --ink-invert: #f2f2ee;
@@ -108,6 +110,7 @@
   --page: #09090b;
   --surface: #111114;
   --brand: #3b82f6;
+  --watermark: #1a1a1f;
   --ink: #fafafa;
   --ink-muted: #a1a1aa;
   --ink-invert: #fafafa;
