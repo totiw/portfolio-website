@@ -11,7 +11,11 @@
   --color-surface: var(--surface);
   --color-ink: var(--ink);
   --color-ink-muted: var(--ink-muted);
+  --color-ink-invert: var(--ink-invert);
+  --color-ink-invert-muted: var(--ink-invert-muted);
   --color-brand: var(--brand);
+  --color-cardbg: var(--cardbg);
+  --color-carddark: var(--carddark);
   --font-mono: var(--font-geist-mono);
   --font-sans: var(--font-hanken), ui-sans-serif, system-ui, sans-serif;
   --font-heading: var(--font-hanken), ui-sans-serif, system-ui, sans-serif;
@@ -60,6 +64,10 @@
   --brand: #3b82f6;
   --ink: #101210;
   --ink-muted: #51564f;
+  --ink-invert: #f2f2ee;
+  --ink-invert-muted: #b9bdb4;
+  --cardbg: #ffffff;
+  --carddark: #101210;
 
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
@@ -102,6 +110,10 @@
   --brand: #3b82f6;
   --ink: #fafafa;
   --ink-muted: #a1a1aa;
+  --ink-invert: #fafafa;
+  --ink-invert-muted: #a1a1aa;
+  --cardbg: #18181b;
+  --carddark: #18181b;
 
   --background: oklch(0.145 0 0);
   --foreground: oklch(0.985 0 0);
